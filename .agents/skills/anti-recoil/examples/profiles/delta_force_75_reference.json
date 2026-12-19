@@ -1,0 +1,579 @@
+{
+  "name": "DeltaForce_M250_reference_75",
+  "description": "Three-burst median viewkick centerline; compensation opposite to recoil.",
+  "source_video": [
+    "75.mp4",
+    "75-2.mp4",
+    "75-3.mp4"
+  ],
+  "resolution": [
+    2560,
+    1600
+  ],
+  "game_sensitivity": 0.62,
+  "vertical_sensitivity_factor": 1.1,
+  "fov_horizontal": 115.0,
+  "yaw_deg_per_count": 0.022,
+  "gain_x_counts_per_px": 5.151230224259365,
+  "gain_y_counts_per_px": 4.682936567508514,
+  "scale": 1.75,
+  "shot_interval_ms": 89.52747297297297,
+  "post_shot_delay_ms": 8.0,
+  "smooth_end_margin_ms": 5.0,
+  "microstep_hz": 125.0,
+  "release_pulse": true,
+  "release_guard_ms": 100.0,
+  "release_guard_interval_ms": 10.0,
+  "nominal_rpm": 669.0,
+  "hold_threshold_ms": 65.0,
+  "requires_rmb_held": true,
+  "require_game_foreground": false,
+  "first_shot_compensation": "none (profile origin is shot 1)",
+  "target_process_names": [
+    "deltaforceclient-win64-shipping.exe",
+    "deltaforceclient.exe",
+    "deltaforce.exe"
+  ],
+  "target_window_title_contains": [
+    "Delta Force",
+    "三角洲行动"
+  ],
+  "steps": [
+    {
+      "shot": 2,
+      "dx_right_px": 2.28,
+      "dy_up_px": 9.84
+    },
+    {
+      "shot": 3,
+      "dx_right_px": -4.91,
+      "dy_up_px": 13.13
+    },
+    {
+      "shot": 4,
+      "dx_right_px": 1.8,
+      "dy_up_px": 6.12
+    },
+    {
+      "shot": 5,
+      "dx_right_px": 1.45,
+      "dy_up_px": 6.8
+    },
+    {
+      "shot": 6,
+      "dx_right_px": -4.28,
+      "dy_up_px": 6.79
+    },
+    {
+      "shot": 7,
+      "dx_right_px": -1.97,
+      "dy_up_px": 5.49
+    },
+    {
+      "shot": 8,
+      "dx_right_px": 0.38,
+      "dy_up_px": 6.79
+    },
+    {
+      "shot": 9,
+      "dx_right_px": -0.77,
+      "dy_up_px": 8.36
+    },
+    {
+      "shot": 10,
+      "dx_right_px": -1.32,
+      "dy_up_px": 4.06
+    },
+    {
+      "shot": 11,
+      "dx_right_px": -1.89,
+      "dy_up_px": 5.55
+    },
+    {
+      "shot": 12,
+      "dx_right_px": 0.96,
+      "dy_up_px": 5.27
+    },
+    {
+      "shot": 13,
+      "dx_right_px": 0.82,
+      "dy_up_px": 9.97
+    },
+    {
+      "shot": 14,
+      "dx_right_px": -1.45,
+      "dy_up_px": 3.56
+    },
+    {
+      "shot": 15,
+      "dx_right_px": -2.09,
+      "dy_up_px": 6.14
+    },
+    {
+      "shot": 16,
+      "dx_right_px": -0.19,
+      "dy_up_px": 4.9
+    },
+    {
+      "shot": 17,
+      "dx_right_px": -3.12,
+      "dy_up_px": 4.93
+    },
+    {
+      "shot": 18,
+      "dx_right_px": 0.3,
+      "dy_up_px": 4.76
+    },
+    {
+      "shot": 19,
+      "dx_right_px": 0.04,
+      "dy_up_px": 4.83
+    },
+    {
+      "shot": 20,
+      "dx_right_px": -5.47,
+      "dy_up_px": 3.8
+    },
+    {
+      "shot": 21,
+      "dx_right_px": -2.46,
+      "dy_up_px": 2.45
+    },
+    {
+      "shot": 22,
+      "dx_right_px": 1.33,
+      "dy_up_px": 4.0
+    },
+    {
+      "shot": 23,
+      "dx_right_px": -0.49,
+      "dy_up_px": 4.18
+    },
+    {
+      "shot": 24,
+      "dx_right_px": -2.56,
+      "dy_up_px": 3.4
+    },
+    {
+      "shot": 25,
+      "dx_right_px": -4.67,
+      "dy_up_px": 4.98
+    },
+    {
+      "shot": 26,
+      "dx_right_px": -2.21,
+      "dy_up_px": 5.34
+    },
+    {
+      "shot": 27,
+      "dx_right_px": -0.3,
+      "dy_up_px": 1.42
+    },
+    {
+      "shot": 28,
+      "dx_right_px": -4.64,
+      "dy_up_px": 4.43
+    },
+    {
+      "shot": 29,
+      "dx_right_px": -4.31,
+      "dy_up_px": 2.75
+    },
+    {
+      "shot": 30,
+      "dx_right_px": 0.46,
+      "dy_up_px": 6.44
+    },
+    {
+      "shot": 31,
+      "dx_right_px": -2.47,
+      "dy_up_px": 2.64
+    },
+    {
+      "shot": 32,
+      "dx_right_px": -0.49,
+      "dy_up_px": 5.53
+    },
+    {
+      "shot": 33,
+      "dx_right_px": -1.18,
+      "dy_up_px": 3.25
+    },
+    {
+      "shot": 34,
+      "dx_right_px": -0.79,
+      "dy_up_px": 5.52
+    },
+    {
+      "shot": 35,
+      "dx_right_px": -4.19,
+      "dy_up_px": 3.58
+    },
+    {
+      "shot": 36,
+      "dx_right_px": -6.83,
+      "dy_up_px": 2.35
+    },
+    {
+      "shot": 37,
+      "dx_right_px": 0.64,
+      "dy_up_px": 4.76
+    },
+    {
+      "shot": 38,
+      "dx_right_px": -5.71,
+      "dy_up_px": 3.73
+    },
+    {
+      "shot": 39,
+      "dx_right_px": -1.37,
+      "dy_up_px": 5.61
+    },
+    {
+      "shot": 40,
+      "dx_right_px": -2.7,
+      "dy_up_px": 6.36
+    },
+    {
+      "shot": 41,
+      "dx_right_px": -1.23,
+      "dy_up_px": 6.35
+    },
+    {
+      "shot": 42,
+      "dx_right_px": 3.8,
+      "dy_up_px": 4.8
+    },
+    {
+      "shot": 43,
+      "dx_right_px": -3.9,
+      "dy_up_px": 5.71
+    },
+    {
+      "shot": 44,
+      "dx_right_px": -8.72,
+      "dy_up_px": 4.18
+    },
+    {
+      "shot": 45,
+      "dx_right_px": -0.52,
+      "dy_up_px": 6.19
+    },
+    {
+      "shot": 46,
+      "dx_right_px": -4.36,
+      "dy_up_px": 4.45
+    },
+    {
+      "shot": 47,
+      "dx_right_px": -4.9,
+      "dy_up_px": 3.68
+    },
+    {
+      "shot": 48,
+      "dx_right_px": -1.07,
+      "dy_up_px": 5.75
+    },
+    {
+      "shot": 49,
+      "dx_right_px": -1.06,
+      "dy_up_px": 4.04
+    },
+    {
+      "shot": 50,
+      "dx_right_px": 0.62,
+      "dy_up_px": 5.55
+    },
+    {
+      "shot": 51,
+      "dx_right_px": -4.03,
+      "dy_up_px": 3.66
+    },
+    {
+      "shot": 52,
+      "dx_right_px": 1.6,
+      "dy_up_px": 3.75
+    },
+    {
+      "shot": 53,
+      "dx_right_px": -0.52,
+      "dy_up_px": 6.51
+    },
+    {
+      "shot": 54,
+      "dx_right_px": -2.54,
+      "dy_up_px": 2.88
+    },
+    {
+      "shot": 55,
+      "dx_right_px": -7.44,
+      "dy_up_px": 3.76
+    },
+    {
+      "shot": 56,
+      "dx_right_px": -2.94,
+      "dy_up_px": 5.31
+    },
+    {
+      "shot": 57,
+      "dx_right_px": -3.63,
+      "dy_up_px": 3.53
+    },
+    {
+      "shot": 58,
+      "dx_right_px": -4.94,
+      "dy_up_px": 6.99
+    },
+    {
+      "shot": 59,
+      "dx_right_px": -3.89,
+      "dy_up_px": 3.64
+    },
+    {
+      "shot": 60,
+      "dx_right_px": 0.66,
+      "dy_up_px": 9.29
+    },
+    {
+      "shot": 61,
+      "dx_right_px": -0.89,
+      "dy_up_px": 5.37
+    },
+    {
+      "shot": 62,
+      "dx_right_px": -4.97,
+      "dy_up_px": 5.45
+    },
+    {
+      "shot": 63,
+      "dx_right_px": 1.0,
+      "dy_up_px": 6.68
+    },
+    {
+      "shot": 64,
+      "dx_right_px": -3.26,
+      "dy_up_px": 7.3
+    },
+    {
+      "shot": 65,
+      "dx_right_px": -5.21,
+      "dy_up_px": 5.24
+    },
+    {
+      "shot": 66,
+      "dx_right_px": -5.89,
+      "dy_up_px": 1.8
+    },
+    {
+      "shot": 67,
+      "dx_right_px": 0.18,
+      "dy_up_px": 4.0
+    },
+    {
+      "shot": 68,
+      "dx_right_px": -0.85,
+      "dy_up_px": 5.05
+    },
+    {
+      "shot": 69,
+      "dx_right_px": -0.15,
+      "dy_up_px": 7.07
+    },
+    {
+      "shot": 70,
+      "dx_right_px": -2.99,
+      "dy_up_px": 4.98
+    },
+    {
+      "shot": 71,
+      "dx_right_px": -0.15,
+      "dy_up_px": 7.76
+    },
+    {
+      "shot": 72,
+      "dx_right_px": -0.86,
+      "dy_up_px": 4.13
+    },
+    {
+      "shot": 73,
+      "dx_right_px": -6.92,
+      "dy_up_px": 4.71
+    },
+    {
+      "shot": 74,
+      "dx_right_px": -5.09,
+      "dy_up_px": 3.25
+    },
+    {
+      "shot": 75,
+      "dx_right_px": -3.48,
+      "dy_up_px": 5.11
+    }
+  ],
+  "pre_fire_lead_y_fraction": 1.0,
+  "aim_correction_y_px_by_shot": [
+    0.0,
+    0.385,
+    0.5183,
+    0.2945,
+    0.4015,
+    0.4037,
+    -0.0219,
+    -0.1721,
+    -0.1255,
+    0.1857,
+    -0.0777,
+    0.2575,
+    0.3315,
+    1.226,
+    1.3577,
+    1.9736,
+    2.1391,
+    2.3131,
+    2.1741,
+    2.1685,
+    2.3095,
+    2.5027,
+    2.2739,
+    1.6907,
+    1.7008,
+    1.3123,
+    1.4562,
+    1.7007,
+    2.2158,
+    1.7945,
+    2.016,
+    1.5116,
+    1.3869,
+    1.476,
+    1.4376,
+    1.4462,
+    1.6895,
+    1.395,
+    0.5029,
+    -0.0728,
+    -1.3941,
+    -3.1749,
+    -4.6915,
+    -6.0226,
+    -7.1842,
+    -8.2803,
+    -8.6415,
+    -9.2259,
+    -9.4838,
+    -9.4677,
+    -9.2504,
+    -8.6315,
+    -7.3244,
+    -5.8956,
+    -4.2997,
+    -3.1403,
+    -2.3558,
+    -2.6462,
+    -3.827,
+    -5.8308,
+    -7.6254,
+    -10.3451,
+    -12.5699,
+    -13.8869,
+    -14.7791,
+    -15.2971,
+    -15.6884,
+    -16.0526,
+    -17.3844,
+    -18.568,
+    -19.688,
+    -19.9061,
+    -19.7762,
+    -19.367,
+    -18.9159
+  ],
+  "aim_correction_note": "Derived from 修正1.mp4 and 修正2.mp4. Pixel correction is applied before each shot and is anchored at shot 1; positive px means move the aim down.",
+  "schema": "fps-recoil-profile",
+  "schema_version": 1,
+  "game": "Delta Force",
+  "shot_count": 75,
+  "scale_x": 1.75,
+  "scale_y": 1.75,
+  "pre_fire_lead_x_fraction": 0.0,
+  "aim_correction_x_px_by_shot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "revision": 1,
+  "refit_history": [],
+  "usage_note": "Sample profile from one 2560x1600 ADS Delta Force setup. Recalibrate for another weapon/scope/sensitivity."
+}
