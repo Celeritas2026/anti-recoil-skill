@@ -9,22 +9,28 @@
 
 重计算都在本地完成：弹药变化检测、背景相机跟踪、曲线拟合和鼠标回放都由脚本执行。AI 只负责调用命令和读取简短的 JSON 摘要，因此即使用较小模型、较少额度也可以完成流程。
 
-## 给 AI 的安装提示词
-
-把下面这段英文提示词发给 AI：
-
-```text
-Download and install the anti-recoil skill from https://github.com/Celeritas2026/anti-recoil-skill: copy .agents/skills/anti-recoil into your skills directory, install its dependencies, run scripts/check_env.py, and tell me when it is ready.
-```
-
-AI 应完成：下载并安装 skill、阅读 `SKILL.md`、安装 `requirements.txt`、确认 `ffmpeg`/`ffprobe` 与 Python 依赖，然后在开始索要录像前报告准备结果。
-
 ## 功能
 
 1. **初始标定**：输入 1–3 段完整 ADS 连射，脚本从 HUD 弹药变化定位每一发，通过背景特征跟踪估计相机后坐力，生成基础骨架。
 2. **应用**：把 profile 加载到低开销的 Windows 运行时。它只发送相对鼠标位移，约 125 Hz 平滑微步，不安装全局鼠标钩子，松键后立即停止。
 3. **迭代修正**：输入用当前 profile 录制的压枪后视频，自动拟合预压、逐发修正和 X/Y 倍率。低置信轴和单录像的比例修改会被质量门控拦下。
 4. **桌面控制**：Tkinter 面板支持轨迹选择、总体/X/Y 联动倍率、轨迹预览、助手启停和最近日志。
+
+## 快速开始
+
+1. 使用目标枪械开镜，站在空白墙面几米外，保持鼠标不动，按住开火直到弹匣打空；录制 **1–3** 段高码率、高帧率视频发给 AI。
+2. AI 完成并启用方案后，打开随附的桌面面板，手动调整总体 / X / Y 倍率，直到游戏内接近无后坐。
+3. **（可选）**保持当前方案启用，在相同枪械和开镜设置下，瞄准远处不动靶标，保持鼠标不动，按住开火直到弹匣打空；录制 **1–3** 段视频发给 AI 继续修正。
+
+## 给 AI 的安装提示词
+
+把下面这段提示词发给 AI：
+
+```text
+Download and install the anti-recoil skill from https://github.com/Celeritas2026/anti-recoil-skill: copy .agents/skills/anti-recoil into your skills directory, install its dependencies, run scripts/check_env.py, and tell me when it is ready.
+```
+
+AI 应完成：下载并安装 skill、阅读 `SKILL.md`、安装 `requirements.txt`、确认 `ffmpeg`/`ffprobe` 与 Python 依赖，然后在开始索要录像前报告准备结果。
 
 ## 运行要求
 
@@ -36,7 +42,7 @@ AI 应完成：下载并安装 skill、阅读 `SKILL.md`、安装 `requirements.
 
 仓库目前包含一份可直接参考的 **Delta Force、2560×1600、75 发 ADS** 配置。其他游戏需要提供匹配的配置：HUD 裁剪区域、弹药颜色阈值、弹容量、跟踪遮罩、灵敏度换算和 profile 默认值。
 
-## 快速开始
+## 手动设置
 
 ```bat
 git clone https://github.com/Celeritas2026/anti-recoil-skill.git
