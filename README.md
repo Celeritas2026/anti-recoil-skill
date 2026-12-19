@@ -9,13 +9,6 @@ Turn raw FPS spray recordings into a calibrated, smooth recoil-compensation prof
 
 The heavy work runs locally: shot detection, background camera tracking, curve fitting, and mouse-movement playback. AI agents only orchestrate commands and read compact JSON reports, so the workflow remains usable with small models and tight token budgets.
 
-## What it does
-
-1. **Initial calibration** — takes 1–3 complete ADS burst recordings, finds every shot from the HUD ammo changes, estimates camera recoil with background feature tracking, and writes a base recoil skeleton.
-2. **Application** — loads the profile into a low-overhead Windows helper. The runtime sends only relative mouse movement, uses about 125 Hz smooth microsteps, installs no global mouse hook, and stops immediately when the hold ends.
-3. **Iterative refinement** — takes recordings made with the active profile. It fits pre-fire lead, per-shot correction curves, and X/Y scale ratios. Low-confidence axes and single-clip scale changes are gated out instead of being forced.
-4. **Desktop control** — a Tkinter panel for profile selection, overall/X/Y linked scales, a live trajectory preview, helper start/stop, and recent logs.
-
 ## Quick start
 
 1. Record **1–3** high-bitrate, high-frame-rate videos: use the target weapon in ADS, stand a few meters from a blank wall, do not move the mouse, and hold fire until the magazine is empty. Send the videos to your AI.
@@ -31,6 +24,13 @@ Download and install the anti-recoil skill from https://github.com/Celeritas2026
 ```
 
 The agent should install the skill, read its `SKILL.md`, install `requirements.txt`, verify `ffmpeg`/`ffprobe`, and report readiness before asking for footage.
+
+## What it does
+
+1. **Initial calibration** — takes 1–3 complete ADS burst recordings, finds every shot from the HUD ammo changes, estimates camera recoil with background feature tracking, and writes a base recoil skeleton.
+2. **Application** — loads the profile into a low-overhead Windows helper. The runtime sends only relative mouse movement, uses about 125 Hz smooth microsteps, installs no global mouse hook, and stops immediately when the hold ends.
+3. **Iterative refinement** — takes recordings made with the active profile. It fits pre-fire lead, per-shot correction curves, and X/Y scale ratios. Low-confidence axes and single-clip scale changes are gated out instead of being forced.
+4. **Desktop control** — a Tkinter panel for profile selection, overall/X/Y linked scales, a live trajectory preview, helper start/stop, and recent logs.
 
 ## Requirements
 
