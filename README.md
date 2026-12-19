@@ -20,7 +20,7 @@ The heavy work runs locally: shot detection, background camera tracking, curve f
 
 1. Record **1–3** high-bitrate, high-frame-rate videos: use the target weapon in ADS, stand a few meters from a blank wall, do not move the mouse, and hold fire until the magazine is empty. Send the videos to your AI.
 2. After the AI builds and enables the profile, open the bundled desktop panel and manually adjust the overall/X/Y multipliers until recoil is nearly gone in game.
-3. *(Optional)* With the current profile enabled, record **1–3** more clips under the same weapon and ADS settings: aim at a distant stationary target, do not move the mouse, and hold fire until the magazine is empty. Send them to the AI for another refinement round.
+3. *(Optional)* With the current profile enabled, record **1–3** more clips under the same weapon and ADS settings: aim at a distant stationary target, do not move the mouse, and hold fire until the magazine is empty. Send them to the AI to refine the recoil skeleton.
 
 ## AI install prompt
 

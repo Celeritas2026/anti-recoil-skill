@@ -93,6 +93,8 @@ python scripts\apply_profile.py --profile "<profile.json>" --install
 python scripts\recoil_runtime.pyw --selftest --profile "<profile.json>"
 ```
 
+7. 让用户在桌面面板中手动调节总体 / X / Y 倍率，直到游戏内接近无后坐。用户确认效果后，如需继续校正，再进入工作流 B。
+
 ## 工作流 B：压枪后的实靶复测与自动修正
 
 1. 确认用户提供的修正录像**确实是用当前 profile 的助手录制**。不要把旧 profile 的录像套到新 profile 上。
