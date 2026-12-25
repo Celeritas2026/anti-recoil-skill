@@ -1,5 +1,5 @@
 {
-  "name": "DeltaForce_M250_reference_75",
+  "name": "DeltaForce_ADS_75_reference",
   "description": "Three-burst median viewkick centerline; compensation opposite to recoil.",
   "source_video": [
     "75.mp4",
